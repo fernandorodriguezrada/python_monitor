@@ -1,9 +1,14 @@
 #!/usr/bin/env python3
-from flask import Flask, jsonify
+from flask import Flask, jsonify, render_template
 from monitor_bcv import obtener_tasas
 from datetime import datetime
 
 app = Flask(__name__)
+
+@app.route("/")
+def inicio():
+    return render_template("index.html")
+
 
 @app.route("/api/tasas")
 def tasas():

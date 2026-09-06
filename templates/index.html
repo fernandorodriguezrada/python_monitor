@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>monitor bcv</title>
+</head>
+<body>
+    <p>dolar: <span id="dolar">cargando...</span> Bs.</p>
+    <p>euro: <span id="euro">cargando...</span> Bs.</p>
+
+    <input type="text" id="resultado" readonly style="font-size: 20px; width: 200px; margin-bottom: 10px;"><br>
+
+    <table>
+        <tr>
+            <td>
+                <button onclick="agregar('1')">1</button>
+                <button onclick="agregar('2')">2</button>
+                <button onclick="agregar('3')">3</button><br>
+                <button onclick="agregar('4')">4</button>
+                <button onclick="agregar('5')">5</button>
+                <button onclick="agregar('6')">6</button><br>
+                <button onclick="agregar('7')">7</button>
+                <button onclick="agregar('8')">8</button>
+                <button onclick="agregar('9')">9</button><br>
+                <button onclick="limpiar()">C</button>
+                <button onclick="agregar('0')">0</button>
+                <button onclick="agregar('.')">.</button>
+            </td>
+            <td style="vertical-align: top; padding-left: 20px;">
+                <button onclick="convertir('usd_a_ves')" style="display: block; margin-bottom: 10px; width: 100px;">USD → Bs.</button>
+                <button onclick="convertir('ves_a_usd')" style="display: block; margin-bottom: 10px; width: 100px;">Bs. → USD</button>
+                <button onclick="convertir('eur_a_ves')" style="display: block; margin-bottom: 10px; width: 100px;">EUR → Bs.</button>
+                <button onclick="convertir('ves_a_eur')" style="display: block; width: 100px;">Bs. → EUR</button>
+            </td>
+        </tr>
+    </table>
+
+    <script>
+        let dolar = 0;
+        let euro = 0;
+
+        fetch('/api/tasas')
+            .then(function(respuesta) { return respuesta.json(); })
+            .then(function(datos) {
+                dolar = datos.dolar;
+                euro = datos.euro;
+                document.getElementById('dolar').textContent = dolar;
+                document.getElementById('euro').textContent = euro;
+            })
+            .catch(function(error) {
+                document.getElementById('dolar').textContent = 'Error al cargar';
+                document.getElementById('euro').textContent = 'Error al cargar';
+                console.log('Error:', error);
+            });
+
+        function agregar(valor) {
+            document.getElementById('resultado').value += valor;
+        }
+
+        function limpiar() {
+            document.getElementById('resultado').value = '';
+        }
+
+        function convertir(direccion) {
+            let monto = parseFloat(document.getElementById('resultado').value);
+            if (isNaN(monto)) {
+                document.getElementById('resultado').value = 'Error';
+                return;
+            }
+            let resultado;
+            if (direccion === 'usd_a_ves') {
+                resultado = monto * dolar;
+            } else if (direccion === 'ves_a_usd') {
+                resultado = monto / dolar;
+            } else if (direccion === 'eur_a_ves') {
+                resultado = monto * euro;
+            } else if (direccion === 'ves_a_eur') {
+                resultado = monto / euro;
+            }
+            document.getElementById('resultado').value = resultado.toFixed(2);
+        }
+    </script>
+</body>
+</html>
