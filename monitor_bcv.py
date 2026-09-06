@@ -16,7 +16,7 @@ def obtener_tasas():
         fin = html.find("</strong>", inicio)
         return html[inicio:fin].strip().replace(",", ".")
 
-    return {
+return {
         "dolar": round(float(extraer_moneda("dolar")), 2),
         "euro": round(float(extraer_moneda("euro")), 2),
     }
