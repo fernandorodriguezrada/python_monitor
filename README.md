@@ -1,9 +1,5 @@
 <p align="center">
-  <img src="docs/assets/banner.svg" alt="Monitor BCV — API Flask y calculadora de tasas" width="100%">
-</p>
-
-<p align="center">
-  <strong>Microservicio en Flask y calculadora web para consultar en tiempo real las tasas oficiales USD y EUR del Banco Central de Venezuela.</strong>
+  <img src="docs/assets/banner.png" alt="Monitor BCV — API Flask y calculadora de tasas" width="100%">
 </p>
 
 <p align="center">
@@ -44,7 +40,7 @@ Ejemplo de respuesta de `GET /api/tasas`:
   "euro": 39.8,
   "moneda": "VES",
   "fuente": "Banco Central de Venezuela",
-  "timestamp": "2026-12-12T11:30:00.000000"
+  "timestamp": "2026-12-12T12:00:00"
 }
 ```
 
@@ -77,5 +73,5 @@ El servidor quedará disponible en `http://127.0.0.1:5000`.
 ## Identidad visual
 
 <p align="center">
-  <img src="docs/assets/palette.svg" alt="Paleta institucional IUTECP" width="100%">
+  <img src="docs/assets/palette.png" alt="Paleta institucional IUTECP" width="100%">
 </p>
