@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" width="1200" height="300" role="img" aria-label="Monitor BCV">
+  <defs>
+    <linearGradient id="pmbg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#262865"/>
+      <stop offset="100%" stop-color="#191B47"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="300" rx="20" fill="url(#pmbg)"/>
+  <!-- Subtle chart lines -->
+  <polyline points="720,240 790,210 855,222 930,158 1005,172 1080,104 1150,118" fill="none" stroke="#FFE001" stroke-opacity="0.28" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="930" cy="158" r="5" fill="#FFE001" fill-opacity="0.5"/>
+  <circle cx="1080" cy="104" r="6" fill="#FFE001"/>
+  <rect x="0" y="292" width="1200" height="8" rx="4" fill="#FFE001"/>
+  <!-- Icon -->
+  <g transform="translate(64, 72)">
+    <rect width="84" height="84" rx="18" fill="#FFE001"/>
+    <text x="42" y="55" text-anchor="middle" fill="#262865" font-family="ui-monospace, JetBrains Mono, monospace" font-size="34" font-weight="800">Bs.</text>
+  </g>
+  <text x="172" y="114" fill="#FFFFFF" font-family="ui-sans-serif, system-ui, -apple-system, sans-serif" font-size="44" font-weight="800" letter-spacing="-0.8">Monitor BCV</text>
+  <text x="174" y="150" fill="#D5D7EE" font-family="ui-sans-serif, system-ui, -apple-system, sans-serif" font-size="17.5">Scraper Python, API JSON y calculadora web de tasas BCV</text>
+  
+  <g transform="translate(174, 188)">
+    <rect width="90" height="28" rx="14" fill="rgba(255,224,1,0.14)" stroke="rgba(255,224,1,0.45)" stroke-width="1"/>
+    <text x="45.0" y="18" text-anchor="middle" fill="#FFE001" font-family="ui-monospace, JetBrains Mono, monospace" font-size="12" font-weight="600">Python 3</text>
+  </g>
+  <g transform="translate(274, 188)">
+    <rect width="68" height="28" rx="14" fill="rgba(255,224,1,0.14)" stroke="rgba(255,224,1,0.45)" stroke-width="1"/>
+    <text x="34.0" y="18" text-anchor="middle" fill="#FFE001" font-family="ui-monospace, JetBrains Mono, monospace" font-size="12" font-weight="600">Flask</text>
+  </g>
+  <g transform="translate(352, 188)">
+    <rect width="90" height="28" rx="14" fill="rgba(255,224,1,0.14)" stroke="rgba(255,224,1,0.45)" stroke-width="1"/>
+    <text x="45.0" y="18" text-anchor="middle" fill="#FFE001" font-family="ui-monospace, JetBrains Mono, monospace" font-size="12" font-weight="600">REST API</text>
+  </g>
+  <g transform="translate(452, 188)">
+    <rect width="114" height="28" rx="14" fill="rgba(255,224,1,0.14)" stroke="rgba(255,224,1,0.45)" stroke-width="1"/>
+    <text x="57.0" y="18" text-anchor="middle" fill="#FFE001" font-family="ui-monospace, JetBrains Mono, monospace" font-size="12" font-weight="600">BCV Scraper</text>
+  </g>
+  <g transform="translate(576, 188)">
+    <rect width="74" height="28" rx="14" fill="rgba(255,224,1,0.14)" stroke="rgba(255,224,1,0.45)" stroke-width="1"/>
+    <text x="37.0" y="18" text-anchor="middle" fill="#FFE001" font-family="ui-monospace, JetBrains Mono, monospace" font-size="12" font-weight="600">IUTECP</text>
+  </g>
+  <!-- API preview chip -->
+  <g transform="translate(918, 58)">
+    <rect width="218" height="176" rx="14" fill="#131538" stroke="rgba(255,224,1,0.35)" stroke-width="1.2"/>
+    <text x="18" y="32" fill="#FFE001" font-family="ui-monospace, JetBrains Mono, monospace" font-size="12" font-weight="700">GET /api/tasas</text>
+    <line x1="18" y1="44" x2="200" y2="44" stroke="rgba(255,255,255,0.12)"/>
+    <text x="18" y="68" fill="#A9B1E6" font-family="ui-monospace, JetBrains Mono, monospace" font-size="12">"moneda": "VES"</text>
+    <text x="18" y="92" fill="#FFFFFF" font-family="ui-monospace, JetBrains Mono, monospace" font-size="12">"dolar":  36.50</text>
+    <text x="18" y="116" fill="#FFFFFF" font-family="ui-monospace, JetBrains Mono, monospace" font-size="12">"euro":   39.80</text>
+    <text x="18" y="140" fill="#FFE001" font-family="ui-monospace, JetBrains Mono, monospace" font-size="12">"fuente": "BCV"</text>
+  </g>
+</svg>
